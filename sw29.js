@@ -1,4 +1,4 @@
-const cacheName='courtlab-29'
+const cacheName='courtlab-29b'
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(cacheName)
  await cache.addAll(['./index.html','./game.webmanifest','./192.png','./512.png'])
